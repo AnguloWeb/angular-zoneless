@@ -1,0 +1,6 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": { "outDir": "../../out-tsc/conzone", "types": [] },
+  "files": ["src/main.zone.ts"],
+  "include": ["src/app/**/*.ts"]
+}

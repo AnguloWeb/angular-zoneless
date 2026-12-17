@@ -1,0 +1,5 @@
+html, body { margin: 0; background: #0d0f13; color: #ece7db; font: 15px/1.4 system-ui, sans-serif; }
+header { position: sticky; top: 0; display: flex; gap: 24px; align-items: center; padding: 14px 20px; background: #15181e; }
+button { background: #e23c52; color: #fff; border: 0; border-radius: 8px; padding: 8px 14px; font: inherit; }
+.lista { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px 16px; padding: 12px 20px; }
+.fila { display: flex; justify-content: space-between; gap: 8px; padding: 4px 8px; background: #15181e; border-radius: 6px; font-size: 12px; }
